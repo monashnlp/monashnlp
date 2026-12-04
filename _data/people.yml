@@ -5,21 +5,57 @@
   homepage: https://rezahaffari.github.io/HomePage/HomePage.html
   topics: ''
   photo: images/teampic/synced/gholamreza-haffari.jpg
+- name: Sarvnaz Karimi
+  role: Associate Professor
+  group: Staff
+  homepage: ''
+  topics: ''
+  photo: ''
 - name: Lizhen Qu
   role: Lecturer
   group: Staff
   homepage: https://research.monash.edu/en/persons/lizhen-qu
   topics: ''
   photo: images/teampic/synced/lizhen-qu.jpg
-- name: Ehsan Shareghi
-  role: Lecturer
-  group: Staff
-  homepage: https://eehsan.github.io/
-  topics: ''
-  photo: images/teampic/synced/ehsan-shareghi.jpg
 - name: Trang Vu
   role: Lecturer
   group: Staff
   homepage: https://trangvu.github.io/
   topics: ''
   photo: images/teampic/synced/trang-vu.jpg
+- name: Minghan Wang
+  role: Research Fellow
+  group: Staff
+  homepage: ''
+  topics: ''
+  photo: ''
+- name: Naim Rastgoo
+  role: Research Fellow
+  group: Staff
+  homepage: ''
+  topics: ''
+  photo: ''
+- name: Linhao Luo
+  role: Research Fellow
+  group: Staff
+  homepage: ''
+  topics: ''
+  photo: ''
+- name: Tongtong Wu
+  role: Research Fellow
+  group: Staff
+  homepage: ''
+  topics: ''
+  photo: ''
+- name: Viet-Thanh Pham
+  role: PhD Student
+  group: Students
+  homepage: https://scholar.google.com/citations?user=Q7LYPvoAAAAJ
+  topics: ''
+  photo: images/teampic/synced/viet-thanh-pham.jpg
+- name: Ehsan Shareghi
+  role: Alumni
+  group: Alumni
+  homepage: https://eehsan.github.io/
+  topics: ''
+  photo: images/teampic/synced/ehsan-shareghi.jpg
