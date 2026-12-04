@@ -1,0 +1,11 @@
+# Google Drive sources for scripts/sync_google.py.
+# Each must be shared (Viewer) with the service account's email address.
+
+# "MonashNLP website data" (tabs: People, Publications, News)
+sheet_id: 1KdQDE2OsgcdWyNCxnjQ4ZDXYCq0q2-XpligZ0ErBgRg
+
+# "MonashNLP website – About (home page text)": shown on the home page
+about_doc_id: 1JVvBj_PwZ_-XUxcGedW1Nz_l8tjRSbTlS1DdRVKKoXw
+
+# "MonashNLP website – Vacancies": shown on /vacancies
+vacancies_doc_id: 18fRl-JGp4Kf1lrdD_bgak_kAas_aW1tc1nzEr-fh148
